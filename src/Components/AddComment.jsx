@@ -6,7 +6,7 @@ import { database } from '../firebase-config'
 import { set, ref } from 'firebase/database'
 
 function AddComment() {
-  const { pending, currentUser, signIn, signUserOut } = useAuth()
+  const { currentUser, signIn, signUserOut } = useAuth()
   const [comment, setComment] = useState('')
 
   function handleSubmit() {
@@ -27,8 +27,6 @@ function AddComment() {
       setComment('')
     }
   }
-
-  // if (pending) return <img src='../Assets/spinner.gif' alt='loading...' />
 
   if (!currentUser) {
     return (
