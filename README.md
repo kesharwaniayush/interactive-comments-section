@@ -1,31 +1,30 @@
 # Frontend Mentor - Interactive comments section solution
 
-This is a solution to the [Interactive comments section challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/interactive-comments-section-iG1RugEG9). Frontend Mentor challenges help you improve your coding skills by building realistic projects.
+This is a solution to the [Interactive comments section challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/interactive-comments-section-iG1RugEG9).
+Frontend Mentor challenges help developers improve their coding skills by building real-world projects.
 
 ## Overview
 
-### The challenge
-
+### The Challenge
 Users should be able to:
 
 - View the optimal layout for the app depending on their device's screen size
-- See hover states for all interactive elements on the page
-- Sign in
-- Create, Read, Update, and Delete comments and replies
+- See hover states for all interactive elements
+- Sign in to the application
+- Create, read, update, and delete comments and replies
 - Upvote and downvote comments
 
-## My process
+## My Process
 
-### Built with
-
+### Built With
 - Semantic HTML5 markup
 - CSS custom properties
 - Flexbox
 - CSS Grid
 - Mobile-first workflow
-- [React](https://reactjs.org/) - JS library
+- React.js
 - Firebase
 
-### What I learned
-
-I learnt how to use firebase, also learned how to deal with authentication through this project
+## What I Learned
+Through this project, I learned how to integrate **Firebase** with a React application and implement **user authentication**.  
+I also gained experience in building a **CRUD-based comment system**, managing component state, and handling real-time user interactions.
